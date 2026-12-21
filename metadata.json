@@ -1,0 +1,6 @@
+{
+  "name": "3D Smart Automatic Plant Watering System",
+  "description": "เว็บแอปพลิเคชันจำลองระบบรดน้ำต้นไม้อัตโนมัติ 3 มิติ พร้อมเซนเซอร์ความชื้นในดิน ระบบควบคุมปั๊มน้ำ และแดชบอร์ดแสดงผลแบบเรียลไทม์ โดย นางสาวอารยา เจริญศิลป์ ชั้น ม.4/12 เลขที่ 1",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
